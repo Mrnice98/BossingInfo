@@ -709,6 +709,12 @@ public class KphPlugin extends Plugin
             return 0;
         }
 
+        if(message.contains("The Fractured Archive: Total completion time:"))
+        {
+            timeMessage = message;
+            return 0;
+        }
+
 
         else
             return 0;
