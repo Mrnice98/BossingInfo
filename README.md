@@ -13,16 +13,78 @@ Alternatively feel free to leave a comment or open an issue on GitHub
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### **__Supported Bosses:__**                                                                                                                                                                                                                                                                                                   
-- Currently the plugin has full support for the following bosses:  
-  `Zulrah`   `Vorkath`   `Nightmare`   `Theater of Blood & HM`   `Chambers of Xeric & CM`   `Alchemical Hydra`   `Grotesque Guardians`   `The Gauntlet & Corrupted`   `TzTok-Jad`    `Thermonuclear smoke devil`  `Cerberus`   `Chaos Fanatic`   `Crazy archaeologist`   `Scorpia`   `King Black Dragon`  `Chaos Elemental`  `Venenatis`   `Callisto`  `Giant Mole`   `Dagannoth Kings`   `Sarachnis`   `Kalphite Queen`   `Kree'arra`   `Commander Zilyana`   `General Graardor`   `K'ril   Tsutsaroth`   `Corporeal Beast` `Kraken`  `Abyssal Sire`  `Vet'ion`  `Barrows` `Nex` `TOA` `Muspah`
-  
-- Special Bosses:  
-  `Vet'ion`  `Barrows`  `Dagannoth Kings`  
-     **These bosses use special mechanics and may not work perfectly*  
-       
-- Currently The plugin does not have support for:  
- `Wintertodt`   `Zalcano`   `Penance Queen`
+### Raids
+
+- Chambers of Xeric and CM
+- The Fractured Archive
+- Theatre of Blood and HM
+- Tombs of Amascut
+
+### Bosses
+
+- Abyssal Sire
+- Alchemical Hydra
+- Amoxliatl
+- Araxxor
+- Barrows Chests
+- Brutus
+- Callisto and Artio
+- Cerberus
+- Chaos Elemental
+- Chaos Fanatic
+- Commander Zilyana
+- Corporeal Beast
+- Crazy Archaeologist
+- Dagannoth Kings
+- Deranged Archaeologist
+- Duke Sucellus
+- The Fight Caves (TzTok-Jad)
+- Fortis Colosseum
+- The Gauntlet (including Corrupted Gauntlet)
+- General Graardor
+- Giant Mole
+- Grotesque Guardians
+- The Hueycoatl
+- The Inferno (TzKal-Zuk)
+- Kalphite Queen
+- King Black Dragon
+- Kraken
+- Kree'arra
+- K'ril Tsutsaroth
+- The Leviathan
+- The Mad Angel
+- Maggot King
+- Nex
+- The Nightmare and Phosani's Nightmare
+- Phantom Muspah
+- Royal Titans
+- Sarachnis
+- Scorpia
+- Scurrius
+- Shellbane Gryphon
+- Thermonuclear Smoke Devil
+- Vardorvis
+- Venenatis and Spindel
+- Vet'ion and Calvar'ion
+- Vorkath
+- The Whisperer
+- Yama
+- Zulrah
+
+Barrows, Dagannoth Kings, and Calvar'ion/Vet'ion use special mechanics and may not work perfectly.
+
+### Unsupported Bosses
+
+- Bryophyta
+- Doom of Mokhaiotl
+- Hespori
+- Moons of Peril
+- Obor
+- Penance Queen
+- Skotizo
+- Tempoross
+- Wintertodt
+- Zalcano
  
  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

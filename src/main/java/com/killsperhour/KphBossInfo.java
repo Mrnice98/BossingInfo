@@ -62,6 +62,7 @@ enum KphBossInfo
     TOA_NORMAL("TOA Normal",ItemID.TUMEKENS_GUARDIAN,1,-1,1,"Your completed Tombs of Amascut count is:"),
     TOA_EXPERT("TOA Expert",ItemID.AKKHITO,1,-1,1,"Your completed Tombs of Amascut: Expert Mode count is:"),
 
+    FRACTURED_ARCHIVE("The Fractured Archive",34646,1,-1,1,"Your completed Fractured Archive count is:"),
 
     COLOSSEUM("Colosseum",ItemID.SMOL_HEREDIT,1,-1,1,"Your Sol Heredit kill count is:"),
 
@@ -189,6 +190,7 @@ enum KphBossInfo
         timeMessages.add("Tombs of Amascut: Expert Mode total completion time:");
         timeMessages.add("Tombs of Amascut total completion time:");//normal mode
         timeMessages.add("Colosseum duration:");
+        timeMessages.add("The Fractured Archive: Total completion time:");
     }
 
     static
@@ -284,6 +286,10 @@ enum KphBossInfo
         //TOA byWords
         bossByWords.put("TOA","TOA Normal");
 
+        //The Fractured Archive byWords
+        bossByWords.put("fractured archive","The Fractured Archive");
+        bossByWords.put("tfa","The Fractured Archive");
+
 
         bossByWords.put("hydra","Alchemical Hydra");
 
@@ -314,6 +320,7 @@ enum KphBossInfo
         bossByWordsLoot.put("Branda the Fire Queen","Royal Titans");
         bossByWordsLoot.put("Eldric the Ice King","Royal Titans");
         bossByWordsLoot.put("Shellbane gryphon","Shellbane Gryphon");
+        bossByWordsLoot.put("Fractured Archive","The Fractured Archive");
     }
 
 
